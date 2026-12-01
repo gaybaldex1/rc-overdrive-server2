@@ -5,20 +5,11 @@
 	"compatibility_date": "2025-10-08",
 	"upload_source_maps": true,
 	"migrations": [
-		{
-			"new_sqlite_classes": ["MyDurableObject"],
-			"tag": "v1"
-		}
+		{ "tag": "v1", "new_sqlite_classes": ["MyDurableObject"] },
+		{ "tag": "v2", "renamed_classes": [{ "from": "MyDurableObject", "to": "RcRoom" }] }
 	],
 	"durable_objects": {
-		"bindings": [
-			{
-				"class_name": "MyDurableObject",
-				"name": "MY_DURABLE_OBJECT"
-			}
-		]
+		"bindings": [{ "class_name": "RcRoom", "name": "RC" }]
 	},
-	"observability": {
-		"enabled": true
-	}
+	"observability": { "enabled": true }
 }
